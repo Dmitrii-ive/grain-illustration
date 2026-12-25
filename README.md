@@ -93,4 +93,10 @@ skills/grain-illustration/
     └── check.md             проверка на ошибки
 ```
 
-Лицензия — MIT.
+## Author
+
+Dmitrii Sergeev: [Telegram channel](https://t.me/ive_from_0_to_1) · [LinkedIn](https://www.linkedin.com/in/dimitri-ive)
+
+## License
+
+MIT

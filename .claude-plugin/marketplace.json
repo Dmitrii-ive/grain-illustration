@@ -1,6 +1,6 @@
 {
   "name": "grain-illustration",
-  "owner": { "name": "Grain Illustration" },
+  "owner": { "name": "Dmitrii Sergeev" },
   "plugins": [
     {
       "name": "grain-illustration",
