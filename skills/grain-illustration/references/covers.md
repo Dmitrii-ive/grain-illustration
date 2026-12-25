@@ -43,4 +43,10 @@
 
 `LAYOUT: the upper third is one calm flat surface with nothing on it. All the action is in the lower two thirds, centered. CAMERA: {строка из таблицы}.`
 
-**Отдельный предмет.** Блок LAYOUT не нужен.
+**Иллюстрация в статью или на слайд, 16:9 или свой формат.** Текста поверх не будет, пустая зона не нужна.
+
+`LAYOUT: the main action sits near the center and is easy to read at a small size. Keep some calm space around it, no large empty zone. CAMERA: {строка из таблицы, слово "empty zone" заменить на "calm background"}.`
+
+В строках SCENE и CAMERA `on the right`, `the right half` заменить на `near the center`. Последний абзац шаблона про шов убрать.
+
+**Отдельный предмет или персонаж.** Блок LAYOUT не нужен.
