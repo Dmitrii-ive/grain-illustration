@@ -1,0 +1,11 @@
+{
+  "name": "grain-illustration",
+  "owner": { "name": "Grain Illustration" },
+  "plugins": [
+    {
+      "name": "grain-illustration",
+      "source": "./",
+      "description": "Иллюстрации в одном стиле: плоские грани, зерно, один яркий акцент."
+    }
+  ]
+}
